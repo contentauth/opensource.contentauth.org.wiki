@@ -21,17 +21,19 @@ Edit `sidebars.js` and add something like:
    id: '<repo_name>/readme',
 },
 ```
-If you need to get the README from a branch other than main, add a branch property like this:
+If you need to get the README from a branch other than `main`, add a `branch` property like this:
 ```
 {
   dest: resolve(__dirname, '../docs/c2pa-python-example/readme.md'),
   repo: 'contentauth/c2pa-python',
   path: 'README.md',
-  branch: 'flesh-out-doc'
+  branch: 'name-of-your-branch'
 },
-  ```
+```
+
 Run the script: 
 ```
 $ npm run docs:fetch-readme
 ```
+
 Then run `npm start` as usual to run site locally.
