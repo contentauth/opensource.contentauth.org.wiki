@@ -12,7 +12,7 @@ Edit `scripts/fetch-readme.js` and add something like
     path: 'README.md',  
 },
 ```
-IMPORTANT: Manually create new `<repo_name>` sub-directory of `/docs` per above.  If you don't do this, the local build will fail.
+IMPORTANT: If this is the first time you used a file from this repo, manually create new `<repo_name>` sub-directory of `/docs` per above.  If you don't do this, the local build will fail.
 
 Edit `sidebars.js` and add something like:
 ```
