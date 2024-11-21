@@ -1,6 +1,6 @@
 These are notes on developing docs and using the site.
 
-## Adding an external repo README to docs
+## Adding an external md file to docs
 
 The site includes markdown files from a number of other repos in the contentauth org.  To add a markdown file from a new external repo to the doc site:
 
