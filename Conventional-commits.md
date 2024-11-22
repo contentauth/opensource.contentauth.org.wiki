@@ -1,10 +1,6 @@
-# How we use Git
+This information comes from https://git.corp.adobe.com/cai/how-we-code/blob/main/git.md. 
 
-This policy applies to all library, application, and configuration repos owned by the CAI team on the Adobe-internal and public GitHub.
-
-## Repository naming
-
-Repository names should be formatted in `kebab-case`. If a repository primarily houses a library that is specific to a particular programming language, it should be suffixed with a descriptor of the language it applies to, such as `c2pa-rs` and `c2pa-js`.
+This policy applies to all library, application, and configuration repos owned by the CAI team on the Adobe-internal and public GitHub.  It's provided in a slightly modified form in the CONTRIBUTING.md file of each open-source repository.
 
 ## Commit messages
 
