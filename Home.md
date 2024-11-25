@@ -2,7 +2,11 @@ These are notes on developing docs and using the site.
 
 ## Adding an external md file to docs
 
-The site includes markdown files from a number of other repos in the contentauth org.  To add a markdown file from a new external repo to the doc site:
+The site includes markdown files from a number of other repos in the contentauth org.  
+
+### Add the file to the fetch-readme script
+
+To add a markdown file from a new external repo to the doc site:
 
 Edit `scripts/fetch-readme.js` and add something like
 ```
@@ -14,13 +18,6 @@ Edit `scripts/fetch-readme.js` and add something like
 ```
 IMPORTANT: If this is the first time you used a file from this repo, manually create new `<repo_name>` sub-directory of `/docs` per above.  If you don't do this, the local build will fail.
 
-Edit `sidebars.js` and add something like:
-```
-{
-   type: 'doc',
-   id: '<repo_name>/readme',
-},
-```
 If you need to get the README from a branch other than `main`, add a `branch` property like this:
 ```
 {
@@ -37,3 +34,13 @@ $ npm run docs:fetch-readme
 ```
 
 Then run `npm start` as usual to run site locally.
+
+### Add the file to the sidebar nav
+
+Edit `sidebars.js` and add something like:
+```
+{
+   type: 'doc',
+   id: '<repo_name>/readme',
+},
+```
