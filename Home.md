@@ -30,7 +30,7 @@ If you need to get the README from a branch other than `main`, add a `branch` pr
 
 Run the script: 
 ```
-$ npm run docs:fetch-readme
+npm run docs:fetch-readme
 ```
 
 Then run `npm start` as usual to run site locally.
