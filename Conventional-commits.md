@@ -1,5 +1,3 @@
-This information comes from https://git.corp.adobe.com/cai/how-we-code/blob/main/git.md. 
-
 This policy applies to all library, application, and configuration repos owned by the CAI team on the Adobe-internal and public GitHub.  It's provided in a slightly modified form in the CONTRIBUTING.md file of each open-source repository.
 
 ## Commit messages
