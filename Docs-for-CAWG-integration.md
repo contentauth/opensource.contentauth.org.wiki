@@ -11,3 +11,7 @@ https://github.com/contentauth/c2pa-rs/tree/main/cawg_identity
 
 This will need to be updated:
 https://opensource.contentauthenticity.org/docs/getting-started#identity
+
+Review:
+- https://opensource.contentauthenticity.org/docs/faqs/#how-can-i-prove-time-and-place-an-image-was-created-without-revealing-my-identity
+- https://opensource.contentauthenticity.org/docs/manifest/assertions-actions#creative-work-assertion
