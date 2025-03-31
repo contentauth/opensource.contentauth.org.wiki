@@ -1,5 +1,7 @@
 This policy applies to all library, application, and configuration repos owned by the CAI team on the Adobe-internal and public GitHub.  It's provided in a slightly modified form in the CONTRIBUTING.md file of each open-source repository.
 
+NOTE: This requirement does NOT currently apply to the opensource.contentauth.org repo. 
+
 ## Commit messages
 
 All commit messages that target a long-lived branch such as _main_ or a release-specific branch should follow [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/#specification). This means that the first word of the commit message should be one of the following:
