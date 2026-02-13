@@ -1,4 +1,4 @@
-This is the handwritten settings reference that is replaced by the auto-generated Settings object ref.
+This is the handwritten settings reference that is replaced by the auto-generated [Settings object ref](https://opensource.contentauthenticity.org/docs/manifest/json-ref/settings-schema).
 
 Saved here for reference.
 
